@@ -1544,7 +1544,7 @@
 	{"iata":"CNB","icao":"YCNM","name":"Coonamble Airport","city":null,"country":"AU","region":"AU-NSW","size":"medium","lat":-30.9809,"lon":148.3778},
 	{"iata":"RKE","icao":"EKRK","name":"Copenhagen Roskilde Airport","city":"Roskilde","country":"DK","region":"DK-85","size":"medium","lat":55.5856,"lon":12.1314},
 	{"iata":"YZS","icao":"CYZS","name":"Coral Harbour Airport","city":"Coral Harbour","country":"CA","region":"CA-NU","size":"medium","lat":64.1933,"lon":-83.3594},
-	{"iata":"NQY","icao":"EGHQ","name":"Cornwall Airport Newquay","city":"Newquay","country":"GB","region":"GB-ENG","size":"medium","lat":50.4406,"lon":-4.9954},
+	{"iata":"NQY","icao":"EGHQ","name":"Cornwall Airport Newquay","city":"Newquay, Cornwall","country":"GB","region":"GB-ENG","size":"medium","lat":50.4406,"lon":-4.9954},
 	{"iata":"CAC","icao":"SBCA","name":"Coronel Adalberto Mendes da Silva Airport","city":"Cascavel","country":"BR","region":"BR-PR","size":"medium","lat":-25.0003,"lon":-53.5012},
 	{"iata":"GVR","icao":"SBGV","name":"Coronel Altino Machado Airport","city":"Governador Valadares","country":"BR","region":"BR-MG","size":"medium","lat":-18.8959,"lon":-41.9829},
 	{"iata":"XMS","icao":"SEMC","name":"Coronel E Carvajal Airport","city":"Macas","country":"EC","region":"EC-S","size":"medium","lat":-2.2992,"lon":-78.1208},
