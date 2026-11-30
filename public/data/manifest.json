@@ -94,8 +94,8 @@
     "url": "https://download.geonames.org/export/dump/cities15000.zip",
     "licence": "CC BY 4.0",
     "note": "Towns over 15,000 people with population; 2394 airport cities got a population.",
-    "fetchedAt": "2026-11-23T13:41:46.857Z",
-    "rows": 34248,
+    "fetchedAt": "2026-11-30T14:30:47.096Z",
+    "rows": 34254,
     "file": "public/data/towns.json"
   },
   "cityPlaces": {
