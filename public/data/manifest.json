@@ -112,8 +112,8 @@
     "url": "https://query.wikidata.org/",
     "licence": "CC0",
     "note": "Site names and coordinates; the card lists sites within 60 km.",
-    "fetchedAt": "2026-11-01T11:24:49.108Z",
-    "rows": 1886,
+    "fetchedAt": "2026-12-01T22:57:14.146Z",
+    "rows": 1880,
     "file": "public/data/heritage.json"
   },
   "visa": {
@@ -121,7 +121,7 @@
     "url": "https://raw.githubusercontent.com/imorte/passport-index-data/main/passport-index-tidy-iso2.csv",
     "licence": "MIT",
     "note": "Visa requirements by passport and destination, indicative, as of 2026-02-17.",
-    "fetchedAt": "2026-11-01T11:24:50.223Z",
+    "fetchedAt": "2026-12-01T22:57:15.084Z",
     "rows": 39601,
     "file": "public/data/visa.json"
   },
@@ -156,9 +156,9 @@
     "source": "Wikimedia pageviews (English Wikipedia, 12 months) + Wikivoyage listing counts",
     "url": "https://wikimedia.org/api/rest_v1/",
     "licence": "Wikimedia metrics CC0; Wikivoyage CC BY-SA 4.0 (counts only)",
-    "note": "202512 to 202610; -1 where a value is unknown; articles checked against the city's coordinates (namesakes refused).",
-    "fetchedAt": "2026-11-01T12:25:23.398Z",
-    "rows": 2741,
+    "note": "202512 to 202611; -1 where a value is unknown; articles checked against the city's coordinates (namesakes refused).",
+    "fetchedAt": "2026-12-01T23:52:23.174Z",
+    "rows": 2746,
     "file": "public/data/fame.json"
   },
   "costs": {
@@ -166,7 +166,7 @@
     "url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
     "licence": "CC BY 4.0",
     "note": "Price level relative to the United States (1.0); latest of 2022-2024.",
-    "fetchedAt": "2026-11-01T12:25:25.466Z",
+    "fetchedAt": "2026-12-01T23:52:25.025Z",
     "rows": 193,
     "file": "public/data/costs.json"
   },
@@ -175,8 +175,8 @@
     "url": "https://power.larc.nasa.gov/docs/services/api/temporal/climatology/",
     "licence": "Public domain (NASA); cite NASA POWER",
     "note": "Per city with a large or medium airport: 12 monthly typical daily highs (T2M + T2M_RANGE/2, C) and rain (PRECTOTCORR, mm/day).",
-    "fetchedAt": "2026-11-01T12:25:26.345Z",
-    "rows": 2805,
+    "fetchedAt": "2026-12-01T23:52:26.383Z",
+    "rows": 2807,
     "file": "public/data/climate.json"
   },
   "gtfs:de-fv": {
