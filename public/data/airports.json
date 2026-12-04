@@ -2442,6 +2442,7 @@
 	{"iata":"NTG","icao":"ZSNT","name":"Nantong Xingdong International Airport","city":"Nantong (Tongzhou)","country":"CN","region":"CN-32","size":"medium","lat":32.0736,"lon":120.9801},
 	{"iata":"ACK","icao":"KACK","name":"Nantucket Memorial Airport","city":"Nantucket","country":"US","region":"US-MA","size":"medium","lat":41.2531,"lon":-70.0602},
 	{"iata":"NYK","icao":"HKNL","name":"Nanyuki Civil Airport","city":"Gathiuru","country":"KE","region":"KE-19","size":"medium","lat":-0.0624,"lon":37.0413},
+	{"iata":"APF","icao":"KAPF","name":"Naples Municipal Airport","city":"Naples","country":"US","region":"US-FL","size":"medium","lat":26.1526,"lon":-81.7753},
 	{"iata":"NAW","icao":"VTSC","name":"Narathiwat Airport","city":null,"country":"TH","region":"TH-96","size":"medium","lat":6.5199,"lon":101.743},
 	{"iata":"NAA","icao":"YNBR","name":"Narrabri Airport","city":"Narrabri","country":"AU","region":"AU-NSW","size":"medium","lat":-30.3192,"lon":149.827},
 	{"iata":"NRA","icao":"YNAR","name":"Narrandera Airport","city":"Narrandera","country":"AU","region":"AU-NSW","size":"medium","lat":-34.7022,"lon":146.512},
