@@ -93,9 +93,9 @@
     "source": "GeoNames cities15000",
     "url": "https://download.geonames.org/export/dump/cities15000.zip",
     "licence": "CC BY 4.0",
-    "note": "Towns over 15,000 people with population; 2394 airport cities got a population.",
-    "fetchedAt": "2026-11-30T14:30:47.096Z",
-    "rows": 34254,
+    "note": "Towns over 15,000 people with population; 2396 airport cities got a population.",
+    "fetchedAt": "2026-12-07T14:15:42.947Z",
+    "rows": 34269,
     "file": "public/data/towns.json"
   },
   "cityPlaces": {
