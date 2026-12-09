@@ -2165,7 +2165,6 @@
 	{"iata":"LRU","icao":"KLRU","name":"Las Cruces International Airport","city":"Las Cruces","country":"US","region":"US-NM","size":"medium","lat":32.2894,"lon":-106.922},
 	{"iata":"LHS","icao":"SAVH","name":"Las Heras Airport","city":"Las Heras","country":"AR","region":"AR-Z","size":"medium","lat":-46.5385,"lon":-68.9653},
 	{"iata":"LSH","icao":"VYLS","name":"Lashio Airport","city":"Lashio","country":"MM","region":"MM-17","size":"medium","lat":22.9779,"lon":97.7522},
-	{"iata":"LTK","icao":"OSLK","name":"Latakia International Airport","city":"Latakia","country":"SY","region":"SY-LA","size":"medium","lat":35.4011,"lon":35.9487},
 	{"iata":"LST","icao":"YMLT","name":"Launceston Airport","city":"Launceston (Western Junction)","country":"AU","region":"AU-TAS","size":"medium","lat":-41.5449,"lon":147.2108},
 	{"iata":"BED","icao":"KBED","name":"Laurence G Hanscom Field","city":"Bedford","country":"US","region":"US-MA","size":"medium","lat":42.47,"lon":-71.289},
 	{"iata":"JOI","icao":"SBJV","name":"Lauro Carneiro de Loyola Airport","city":"Joinville","country":"BR","region":"BR-SC","size":"medium","lat":-26.2245,"lon":-48.7974},
