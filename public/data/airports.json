@@ -2528,7 +2528,6 @@
 	{"iata":"OIM","icao":"RJTO","name":"Oshima Airport","city":"Izu Oshima","country":"JP","region":"JP-13","size":"medium","lat":34.782,"lon":139.36},
 	{"iata":"OSI","icao":"LDOS","name":"Osijek Airport","city":"Osijek(Klisa)","country":"HR","region":"HR-14","size":"medium","lat":45.4624,"lon":18.8113},
 	{"iata":"YND","icao":"CYND","name":"Ottawa / Gatineau Airport","city":"Gatineau","country":"CA","region":"CA-QC","size":"medium","lat":45.5217,"lon":-75.5636},
-	{"iata":"YRO","icao":"CYRO","name":"Ottawa / Rockcliffe Airport","city":"Ottawa","country":"CA","region":"CA-ON","size":"medium","lat":45.4605,"lon":-75.644},
 	{"iata":"AJN","icao":"FMCV","name":"Ouani Airport","city":"Ouani","country":"KM","region":"KM-A","size":"medium","lat":-12.131,"lon":44.43},
 	{"iata":"UVE","icao":"NWWV","name":"Ouvéa Airport","city":"Ouvéa","country":"NC","region":"NC-01","size":"medium","lat":-20.6409,"lon":166.573},
 	{"iata":"OWB","icao":"KOWB","name":"Owensboro Daviess County Airport","city":"Owensboro","country":"US","region":"US-KY","size":"medium","lat":37.7401,"lon":-87.1668},
