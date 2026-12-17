@@ -199,7 +199,7 @@
 	{"iata":"ORD","icao":"KORD","name":"Chicago O'Hare International Airport","city":"Chicago","country":"US","region":"US-IL","size":"large","lat":41.9786,"lon":-87.9048},
 	{"iata":"PLZ","icao":"FAPE","name":"Chief Dawid Stuurman International Airport","city":"Gqeberha (Port Elizabeth)","country":"ZA","region":"ZA-EC","size":"large","lat":-33.9897,"lon":25.6174},
 	{"iata":"BLZ","icao":"FWCL","name":"Chileka International Airport","city":"Blantyre","country":"MW","region":"MW-BL","size":"large","lat":-15.6772,"lon":34.9723},
-	{"iata":"HTA","icao":"UIAA","name":"Chita-Kadala International Airport","city":"Chita","country":"RU","region":"RU-ZAB","size":"large","lat":52.0248,"lon":113.3058},
+	{"iata":"HTA","icao":"UIAA","name":"Chita-Kadala International Airport","city":"Chita","country":"RU","region":"RU-ZAB","size":"large","lat":52.0262,"lon":113.3051},
 	{"iata":"RMO","icao":"LUKK","name":"Chişinău International Airport","city":"Chişinău","country":"MD","region":"MD-CU","size":"large","lat":46.9277,"lon":28.9317},
 	{"iata":"CFK","icao":"DAOI","name":"Chlef Aboubakr Belkaid International Airport","city":"Chlef","country":"DZ","region":"DZ-02","size":"large","lat":36.2166,"lon":1.3411},
 	{"iata":"CKG","icao":"ZUCK","name":"Chongqing Jiangbei International Airport","city":"Chongqing","country":"CN","region":"CN-50","size":"large","lat":29.7123,"lon":106.6519},
