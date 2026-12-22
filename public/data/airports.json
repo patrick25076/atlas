@@ -258,7 +258,7 @@
 	{"iata":"IDR","icao":"VAID","name":"Devi Ahilya Bai Holkar International Airport","city":"Indore","country":"IN","region":"IN-MP","size":"large","lat":22.7214,"lon":75.8005},
 	{"iata":"IQQ","icao":"SCDA","name":"Diego Aracena International Airport","city":"Iquique","country":"CL","region":"CL-TA","size":"large","lat":-20.5363,"lon":-70.1814},
 	{"iata":"NIM","icao":"DRRN","name":"Diori Hamani International Airport","city":"Niamey","country":"NE","region":"NE-8","size":"large","lat":13.4815,"lon":2.1836},
-	{"iata":"DJE","icao":"DTTJ","name":"Djerba Zarzis International Airport","city":"Mellita","country":"TN","region":"TN-82","size":"large","lat":33.8737,"lon":10.7773},
+	{"iata":"DJE","icao":"DTTJ","name":"Djerba Zarzis International Airport","city":"Mellita","country":"TN","region":"TN-82","size":"large","lat":33.8755,"lon":10.7771},
 	{"iata":"JIB","icao":"HDAM","name":"Djibouti-Ambouli Airport","city":"Djibouti City","country":"DJ","region":"DJ-DJ","size":"large","lat":11.5473,"lon":43.1595},
 	{"iata":"DME","icao":"UUDD","name":"Domodedovo International Airport","city":"Moscow","country":"RU","region":"RU-MOS","size":"large","lat":55.4088,"lon":37.9063},
 	{"iata":"DMK","icao":"VTBD","name":"Don Mueang International Airport","city":"Bangkok","country":"TH","region":"TH-10","size":"large","lat":13.9126,"lon":100.607},
