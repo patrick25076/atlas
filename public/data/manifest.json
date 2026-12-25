@@ -4,7 +4,7 @@
     "url": "https://davidmegginson.github.io/ourairports-data/airports.csv",
     "licence": "Public domain",
     "note": "Airports with scheduled passenger service and an IATA code.",
-    "fetchedAt": "2026-12-24T03:20:18.245Z",
+    "fetchedAt": "2026-12-25T03:19:54.928Z",
     "rows": 4009,
     "file": "public/data/airports.json"
   },
@@ -22,8 +22,8 @@
     "url": "https://api.travelpayouts.com/data/en/airlines.json",
     "licence": "Travelpayouts static data (free for partner use)",
     "note": "IATA airline code → name.",
-    "fetchedAt": "2026-12-24T03:20:20.357Z",
-    "rows": 1183,
+    "fetchedAt": "2026-12-25T03:19:57.142Z",
+    "rows": 1184,
     "file": "public/data/airlines.json"
   },
   "cities": {
@@ -31,8 +31,8 @@
     "url": "https://api.travelpayouts.com/data/en/cities.json",
     "licence": "Travelpayouts static data (free for partner use)",
     "note": "City IATA code → name, coordinates, airports on the globe (biggest first).",
-    "fetchedAt": "2026-12-24T03:20:19.492Z",
-    "rows": 3162,
+    "fetchedAt": "2026-12-25T03:19:56.247Z",
+    "rows": 3163,
     "file": "public/data/cities.json"
   },
   "countries": {
@@ -40,7 +40,7 @@
     "url": "https://api.travelpayouts.com/data/en/countries.json",
     "licence": "Travelpayouts static data (free for partner use)",
     "note": "Country name and currency code.",
-    "fetchedAt": "2026-12-24T03:20:20.931Z",
+    "fetchedAt": "2026-12-25T03:19:57.700Z",
     "rows": 253,
     "file": "public/data/countries.json"
   },
@@ -48,8 +48,8 @@
     "source": "Frankfurter (ECB reference rates)",
     "url": "https://api.frankfurter.dev/v1/latest?base=EUR",
     "licence": "Free, commercial use allowed",
-    "note": "Rates per EUR as of 2026-12-23.",
-    "fetchedAt": "2026-12-24T03:20:20.931Z",
+    "note": "Rates per EUR as of 2026-12-24.",
+    "fetchedAt": "2026-12-25T03:19:57.700Z",
     "rows": 104,
     "file": "public/data/countries.json"
   },
@@ -58,7 +58,7 @@
     "url": "https://query.wikidata.org/",
     "licence": "CC0",
     "note": "Practical country facts.",
-    "fetchedAt": "2026-12-24T03:20:20.931Z",
+    "fetchedAt": "2026-12-25T03:19:57.700Z",
     "rows": 223,
     "file": "public/data/countries.json"
   },
@@ -67,7 +67,7 @@
     "url": "https://www.auswaertiges-amt.de/opendata/travelwarning",
     "licence": "Open data of the Auswärtiges Amt",
     "note": "Full and partial travel warnings per country.",
-    "fetchedAt": "2026-12-24T03:20:20.931Z",
+    "fetchedAt": "2026-12-25T03:19:57.700Z",
     "rows": 200,
     "file": "public/data/countries.json"
   },
@@ -75,9 +75,9 @@
     "source": "Nager.Date public holidays",
     "url": "https://nagerholidays.com/api/v4",
     "licence": "Open source (Nager.Date), free API",
-    "note": "Holidays from 2026-12-24 to 2028-01-28, 204 countries.",
-    "fetchedAt": "2026-12-24T03:20:33.695Z",
-    "rows": 3012,
+    "note": "Holidays from 2026-12-25 to 2028-01-29, 204 countries.",
+    "fetchedAt": "2026-12-25T03:20:15.137Z",
+    "rows": 2983,
     "file": "public/data/holidays.json"
   },
   "weather": {
@@ -85,8 +85,8 @@
     "url": "https://api.met.no/weatherapi/locationforecast/2.0/documentation",
     "licence": "CC BY 4.0 (Norwegian Meteorological Institute)",
     "note": "7-day forecast for cities with a large or medium airport; sea temperature where a ferry port is within 15 km.",
-    "fetchedAt": "2026-12-24T03:21:55.393Z",
-    "rows": 2808,
+    "fetchedAt": "2026-12-25T03:21:33.152Z",
+    "rows": 2809,
     "file": "public/data/weather.json"
   },
   "towns": {
