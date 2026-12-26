@@ -736,6 +736,7 @@
 	{"iata":"DXN","icao":"IN-0392","name":"Noida International Airport","city":"Gautam Buddha Nagar","country":"IN","region":"IN-UP","size":"large","lat":28.1799,"lon":77.6118},
 	{"iata":"ORF","icao":"KORF","name":"Norfolk International Airport","city":"Norfolk","country":"US","region":"US-VA","size":"large","lat":36.8953,"lon":-76.201},
 	{"iata":"KIN","icao":"MKJP","name":"Norman Manley International Airport","city":"Kingston","country":"JM","region":"JM-01","size":"large","lat":17.9357,"lon":-76.7875},
+	{"iata":"XXX","icao":"GL-0021","name":"North Pole Santa Airport","city":"North Pole","country":"GL","region":"GL-U-A","size":"large","lat":90.0,"lon":0.0},
 	{"iata":"NOS","icao":"FMNN","name":"Nosy Be International Airport","city":"Nosy Be","country":"MG","region":"MG-D","size":"large","lat":-13.3121,"lon":48.3148},
 	{"iata":"NDB","icao":"GQPP","name":"Nouadhibou International Airport","city":"Nouadhibou","country":"MR","region":"MR-08","size":"large","lat":20.9324,"lon":-17.0302},
 	{"iata":"NKC","icao":"GQNO","name":"Nouakchott–Oumtounsy International Airport","city":"Nouakchott","country":"MR","region":"MR-NKC","size":"large","lat":18.31,"lon":-15.9697},
