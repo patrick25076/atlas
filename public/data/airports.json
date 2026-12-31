@@ -2784,6 +2784,7 @@
 	{"iata":"KXB","icao":"WAWP","name":"Sangia Nibandera Airport","city":"Kolaka","country":"ID","region":"ID-SG","size":"medium","lat":-4.3382,"lon":121.524},
 	{"iata":"ACH","icao":"LSZR","name":"Sankt Gallen Altenrhein Airport","city":"St. Gallen","country":"CH","region":"CH-SG","size":"medium","lat":47.485,"lon":9.5608},
 	{"iata":"SQJ","icao":"ZSSM","name":"Sanming Shaxian Airport","city":"Sanming (Sha)","country":"CN","region":"CN-35","size":"medium","lat":26.4263,"lon":117.8336},
+	{"iata":"XYI","icao":"XP-0003","name":"Sansha Yongxing Airport","city":"Woody Island","country":"XP","region":"XP-U-A","size":"medium","lat":16.8328,"lon":112.344},
 	{"iata":"SBA","icao":"KSBA","name":"Santa Barbara Municipal Airport","city":"Santa Barbara","country":"US","region":"US-CA","size":"medium","lat":34.4262,"lon":-119.84},
 	{"iata":"SNV","icao":"SVSE","name":"Santa Elena de Uairén Airport","city":"Santa Elena de Uairén","country":"VE","region":"VE-F","size":"medium","lat":4.5547,"lon":-61.1452},
 	{"iata":"SAF","icao":"KSAF","name":"Santa Fe Municipal Airport","city":"Santa Fe","country":"US","region":"US-NM","size":"medium","lat":35.6171,"lon":-106.089},
